@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "badgecue-csv"
+version = "0.1.0"
+description = "Review duplicate email addresses in a CSV file locally without dropping any contacts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+badgecue-csv = "review:main"
+
+[tool.setuptools]
+py-modules = ["review"]
